@@ -1,1 +1,1 @@
-# PowerBi_HR_Analytics_Dashboard_Project
+# PowerBi_Data_Analytics_Projects
